@@ -274,7 +274,7 @@ const Technology = () => (
             className="devicons devicon-typescript-plain"
             viewBox="0 0 128 128"
           >
-            ><title>Artboard 4</title>
+            <title>Artboard 4</title>
             <path
               id="plain"
               className="cls-1"
