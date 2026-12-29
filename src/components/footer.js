@@ -2,8 +2,8 @@ import React from "react"
 
 const Footer = () => (
   <footer>
-    &copy; Carol Wong 2020 | Header photo by Fotis Fotopoulos on Unsplash |
-    Icons made by{" "}
+    &copy; Caz 2026 | Header photo by Fotis Fotopoulos on Unsplash | Icons made
+    by{" "}
     <a
       href="https://www.freepik.com/"
       title="Freepik"
