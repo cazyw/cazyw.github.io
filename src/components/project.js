@@ -8,7 +8,7 @@ const getProjectDescriptions = data => {
     projects.push(
       <li key={item.node.id}>
         <Card
-          imageSrc={require(`../images/${item.node.image}`)}
+          imageSrc={require(`../images/${item.node.image}`).default}
           imageAlt={item.node.title}
           projectName={item.node.title}
           projectDescription={item.node.description}
