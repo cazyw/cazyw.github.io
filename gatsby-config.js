@@ -1,8 +1,8 @@
 module.exports = {
   siteMetadata: {
-    title: `Carol Wong | Projects Portfolio`,
-    description: `Carol Wong Projects Portfolio and Fun Stuff`,
-    author: `Carol Wong`,
+    title: `Caz | Projects Portfolio`,
+    description: `Caz Projects Portfolio and Fun Stuff`,
+    author: `Caz`,
     menuLinks: [
       { name: "about", link: "#about" },
       { name: "tech", link: "#technology" },
