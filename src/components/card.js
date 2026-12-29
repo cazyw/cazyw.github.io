@@ -1,5 +1,7 @@
 import React from "react"
 import PropTypes from "prop-types"
+import githubIcon from "../images/github-logo-128.png"
+import demoIcon from "../images/demo-128.png"
 import "./layout.css"
 
 const Card = ({
@@ -29,7 +31,7 @@ const Card = ({
             <a href={projectGithub} target="_blank" rel="noopener external">
               <img
                 className="project-link-icon"
-                src={require("../images/github-logo-128.png")}
+                src={githubIcon}
                 alt="Github Icon"
                 loading="lazy"
               />
@@ -39,7 +41,7 @@ const Card = ({
             <a href={projectDemo} target="_blank" rel="noopener external">
               <img
                 className="project-link-icon"
-                src={require("../images/demo-128.png")}
+                src={demoIcon}
                 alt="Demo Icon"
                 loading="lazy"
               />
